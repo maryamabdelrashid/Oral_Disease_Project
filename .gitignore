@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+*.keras
+
+dataset/
+
+dataset_split/
+
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
